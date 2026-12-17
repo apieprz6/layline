@@ -10,6 +10,8 @@ Decided concurrently with **ADR 0009**, which owns what happens to a recording *
 
 **Amended by ADR 0045**, which flips which way the Race and its Recording point. A Race now holds zero or more Recordings, each belonging to exactly one Race. Deleting a Race deletes all its Recordings, and deleting the last Recording leaves the Race standing. The Race Window is one per Race, stated in the sailor's local wall-clock time and compared against each Recording through its Clock Relation. The zero-rows refusal applies only when no Recording has data inside the window. Uploading a qtVlm export once per race, duplicating identical bytes and every ruling on what may be amended still stand.
 
+**Amended by ADR 0048**: the Race Window, and every Annotation timestamp, is stored as UTC instants rather than naive wall-clock time. A qtVlm Recording brings its own Recording Zone, which is stated, amendable and applied only when read. The reason for the naive window, that a conversion at storage time could silently move a boundary, is kept by making the zone Testimony and never a guess.
+
 ## Context
 
 The upload wizard finishes and the sailor notices the finish time is wrong. What can be changed, and what happens to everything hanging off it?

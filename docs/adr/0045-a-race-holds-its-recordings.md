@@ -10,6 +10,8 @@ Follows ADR 0044, which made a Layline phone recording a second **Recording Form
 Facts to the Recording rather than the Race. Decided without a phone recording in existence: the
 recorder is not built and the boat is hauled (2026-11).
 
+**Amended by ADR 0048**: §4's one Race Window is stored in UTC and shown in the Race Zone, not stored in the sailor's local wall-clock time. Every Recording's Clock Relation is now defined.
+
 ## Context
 
 Map decision 7 has the phone and the qtVlm laptop record side by side until the phone replaces it,
