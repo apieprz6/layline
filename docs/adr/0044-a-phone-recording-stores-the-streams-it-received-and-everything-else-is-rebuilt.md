@@ -5,6 +5,8 @@
 Accepted. Resolves LAY-201, on the map *iOS companion app* (LAY-196). **Amends ADR 0008** for a
 second **Recording Format**; every ruling of 0008 stands for the qtVlm VDR export.
 
+**Amended by ADR 0048** in wording only: a Race Window over a phone recording is in phone receive time because both are UTC; the window is shown in the Race Zone.
+
 Decided without a capture of this boat's bus: the boat was hauled and unpowered when this was
 written (2026-11). The assumptions that rest on published manuals and public sample logs rather than
 on this boat are listed at the end, and the spring capture checks them.
